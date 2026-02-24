@@ -1,0 +1,9 @@
+:root {
+  --index: calc(1vw + 1vh);
+
+  --header-color: #f4efec;
+  --text-color: #cdc6c3;
+
+  --transition-duration: 0.2s;
+  --gallery-gap: calc(var(--index) * 10)
+}
